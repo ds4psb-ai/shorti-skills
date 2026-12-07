@@ -1,0 +1,30 @@
+{
+  "name": "shorti",
+  "owner": {
+    "name": "Shorti",
+    "email": "ceo@shorti.ai",
+    "url": "https://shorti.ai"
+  },
+  "description": "See what is trending on TikTok, Reels and Shorts, the move behind each breakout, who else made it and your own version, and bring feedback on your take back to your AI chat.",
+  "version": "1.7.0",
+  "plugins": [
+    {
+      "name": "shorti",
+      "source": "./",
+      "skills": [
+        "./skills/check-my-take",
+        "./skills/code-film",
+        "./skills/creator-campaign-kit",
+        "./skills/fork-a-hit",
+        "./skills/hook-finder",
+        "./skills/shorti",
+        "./skills/shot-list",
+        "./skills/trend-radar",
+        "./skills/ugc-brief",
+        "./skills/viral-video-breakdown",
+        "./skills/weekly-trend-report",
+        "./skills/what-to-shoot-this-week"
+      ]
+    }
+  ]
+}

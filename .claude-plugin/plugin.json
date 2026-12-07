@@ -1,0 +1,58 @@
+{
+  "name": "shorti",
+  "version": "1.7.0",
+  "description": "See what is trending on TikTok, Reels and Shorts, the move behind each breakout, who else made it and your own version, and bring feedback on your take back to your AI chat.",
+  "author": {
+    "name": "Shorti",
+    "email": "ceo@shorti.ai",
+    "url": "https://shorti.ai"
+  },
+  "homepage": "https://shorti.ai",
+  "keywords": [
+    "shorti",
+    "tiktok",
+    "reels",
+    "shorts",
+    "instagram reels",
+    "youtube shorts",
+    "trend",
+    "trends",
+    "viral",
+    "meme",
+    "hook",
+    "short-form",
+    "short video",
+    "video ideas",
+    "what to shoot",
+    "creator",
+    "video feedback",
+    "쇼티",
+    "숏폼",
+    "틱톡",
+    "릴스",
+    "쇼츠",
+    "트렌드",
+    "밈",
+    "피드백"
+  ],
+  "skills": [
+    "./skills/check-my-take",
+    "./skills/code-film",
+    "./skills/creator-campaign-kit",
+    "./skills/fork-a-hit",
+    "./skills/hook-finder",
+    "./skills/shorti",
+    "./skills/shot-list",
+    "./skills/trend-radar",
+    "./skills/ugc-brief",
+    "./skills/viral-video-breakdown",
+    "./skills/weekly-trend-report",
+    "./skills/what-to-shoot-this-week"
+  ],
+  "mcpServers": {
+    "shorti": {
+      "type": "http",
+      "url": "https://shorti.ai/mcp"
+    }
+  }
+}
